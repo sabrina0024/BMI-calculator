@@ -1,0 +1,136 @@
+@import url('https://fonts.googleapis.com/css2?family=Delius&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+/* common css */
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background: url(../images/bg.jpg);
+    background-size: cover;
+    background-clip: rgb(rgba(12, 12, 12, 0.245));
+    background-position: center;
+    background-repeat: no-repeat;
+    min-height: 100vh;
+    font-family: "Poppins", sans-serif;
+}
+
+.container{
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+
+/* common css */
+
+/* css for box */
+
+.box{
+    width: 400px;
+    background: #fafafa;
+    border-radius: 38px;
+    text-align: center;
+    position: relative;
+}
+
+.box::before{
+    content: '';
+    position: absolute;
+    height: 110%;
+    width: 110%;
+    top: -5%;
+    left: -5%;
+    background: rgba(255, 255, 255, 0.3);
+    box-shadow: 0 0 166px -31px rgba(0, 0, 0, 0.15);
+    border-radius: 38px;
+    z-index: -1;
+}
+
+.box h1{
+    font-size: 36px;
+    font-weight: bold;
+    padding: 30px 0;
+}
+
+.content{
+    padding: 0 40px;
+}
+
+.content .input{
+    padding: 20px 0;
+    background: #ffff;
+    border-radius: 28px;
+    box-shadow: 0 0 95px -30px rgba(0, 0, 0, 0.15);
+    margin-bottom: 20px;
+}
+
+.content .input label{
+    display: block;
+    font-size: 18px;
+    font-weight: 600;
+    margin-bottom: 20px;
+}
+
+.content .input input{
+    border: none;
+    outline: none;
+    border-bottom: 1px solid #b104ef;
+    width: 60%;
+    text-align: center;
+    font-size: 28px;
+    font-family: "Poppins", sans-serif;
+}
+
+button {
+    border: none;
+    outline: none;
+    font-family: "Poppins", sans-serif;
+    padding: 10px 20px;
+    margin-left: 10px;
+    border-radius: 16px;
+    background: #b104ef;
+    color: #ffff;
+    font-size: 16px;
+    font-weight: 600;
+    transition: background .2s ease-out;
+}
+
+button:hover{
+    background: #9641ebd6;
+    color: white;
+}
+
+.result{
+    padding: 30px 20px;
+}
+
+.result p{
+    font-size: 22px;
+    font-weight: 600;
+    color: #000;
+    margin-bottom: 15px;
+
+}
+
+.result #result{
+    font-size: 36px;
+    font-weight: 900;
+    color:#9641ebd6;
+    background: #eaeaea;
+    display: inline-block;
+    padding: 7px 20px;
+    border-radius: 55px;
+    margin-bottom: 25px;
+}
+
+#status span{
+    color:#9641ebd6;
+    font-weight: 800px;
+}
+
+#reset {
+    display: none;
+}
+/* css for box */
